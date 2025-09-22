@@ -1,0 +1,944 @@
+.quadrado {
+    width: 100%; /* O quadrado se ajusta à largura total da tela */
+    height: 100px; /* Altura do quadrado */
+    background: radial-gradient(circle, #000000, #434343); /* Gradiente radial */
+    position: fixed; /* Torna o quadrado fixo */
+    top: 0; /* Posiciona o quadrado no topo da tela */
+    left: 0; /* Alinha o quadrado à esquerda */
+    z-index: 1000; /* Garante que o quadrado fique acima de outros elementos */
+}
+@import url('https://fonts.googleapis.com/css2?family=Alegreya+Sans+SC:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&family=Bebas+Neue&family=IM+Fell+Great+Primer+SC&family=Major+Mono+Display&family=Noto+Serif+Todhri&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+   
+.fonte_1 {
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 4em;
+    color: rgb(255, 255, 255);
+    position: fixed; 
+    top: -50px; 
+    left: 180px; 
+    z-index: 1100; 
+}
+
+.logo {
+    width: 30px;
+    height: 30px;
+    position: fixed; 
+    top: 20px; 
+    left: 50px; 
+    z-index: 1100; 
+}
+.imagem_1{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 120px;
+    left: 8px;
+}
+.fonte_2{
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 6em;
+    color: rgb(55, 55, 55);
+    position: absolute;
+    top: 1400px;
+    left: 1000px;
+}
+.quadrado_2 {
+    width: 50px;   /* Largura do quadrado */
+    height: 5px;  /* Altura do quadrado */
+    background: rgb(91, 91, 91);
+    position: absolute;
+    top: 1650px;
+    left: 1250px; 
+}
+.cor_site{
+    background-color: rgb(250, 252, 255);
+}
+.fonte_3{
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 4em;
+    color: rgb(91, 91, 91);
+    position: absolute;
+    top: 1750px;
+    left: 180px;
+    
+}
+.quadrado_3 {
+    width: 1500px;   /* Largura do quadrado */
+    height: 3px;  /* Altura do quadrado */
+    background: rgb(91, 91, 91);
+    position: absolute;
+    top: 2100px;
+    left: 500px; 
+}
+.carousel {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.carousel-inner {
+    display: flex;
+    width: 400%;
+    animation: slide 10s infinite;
+}
+
+.carousel-inner img {
+    width: 25%;
+    height: auto;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-25%); }
+    50% { transform: translateX(-50%); }
+    75% { transform: translateX(-75%); }
+    100% { transform: translateX(0); }
+}
+.fonte_4{
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 2.5em;
+    color: rgb(91, 91, 91);
+    position: absolute;
+    top: 2070px;
+    left: 8px;
+    
+}
+.quadrado_4 {
+    width: 2525px;   /* Largura do quadrado */
+    height: 500px;  /* Altura do quadrado */
+    background: rgb(49, 49, 49);
+    position: absolute;
+    top: 4700px;
+    left: 8px; 
+}
+.fonte_5{
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 2.5em;
+    color: rgb(91, 91, 91);
+    position: absolute;
+    top: 3650px;
+    left: 8px;
+    
+}
+.fonte_6{
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(91, 91, 91);
+    position: absolute;
+    top: 4000px;
+    left: 1100px;
+    
+}
+.mapa_brasil{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 4100px;
+    left: 1000px;
+}
+
+.quadrado_5 {
+    width: 1000px;   /* Largura do quadrado */
+    height: 1px;  /* Altura do quadrado */
+    background: rgb(49, 49, 49);
+    position: absolute;
+    top: 3900px;
+    left: 750px;
+    z-index: 1; 
+}
+.texto{
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 4700px;
+    left: 300px;
+    z-index: 2;
+}
+.texto_2{
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 4740px;
+    left: 1900px;
+    z-index: 2;
+}
+.Parceiros_1{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 4900px;
+    left: 1790px;
+    z-index: 2;
+}
+.Parceiros_2{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 4900px;
+    left: 1940px;
+    z-index: 2;
+}
+.Parceiros_3{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 4900px;
+    left: 2070px;
+    z-index: 2;
+}
+.circulo_1{
+    width: 100px;  /* Largura do círculo */
+    height: 100px; /* Altura do círculo */
+    background-color: rgb(255, 255, 255); /* Cor de fundo do círculo */
+    border-radius: 50%; /* Define o raio da borda como 50% para criar um círculo */
+    position: absolute;
+    top: 4900px;
+    left: 1930px;
+    z-index: 2;
+}
+.circulo_2{
+    width: 100px;  /* Largura do círculo */
+    height: 100px; /* Altura do círculo */
+    background-color: rgb(255, 255, 255); /* Cor de fundo do círculo */
+    border-radius: 50%; /* Define o raio da borda como 50% para criar um círculo */
+    position: absolute;
+    top: 4900px;
+    left: 2070px;
+    z-index: 2;
+}
+.circulo_3{
+    width: 100px;  /* Largura do círculo */
+    height: 100px; /* Altura do círculo */
+    background-color: rgb(255, 255, 255); /* Cor de fundo do círculo */
+    border-radius: 50%; /* Define o raio da borda como 50% para criar um círculo */
+    position: absolute;
+    top: 4900px;
+    left: 1790px;
+    z-index: 2;
+}
+.texto_3{
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 4900px;
+    left: 300px;
+    z-index: 2;
+}
+.icon_1{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 70px;
+    left: 0px;
+    z-index: 2;
+}
+.icon_2{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 110px;
+    left: 0px;
+    z-index: 2;
+}
+.icon_3{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 150px;
+    left: 0px;
+    z-index: 2;
+}
+.espacamento {
+    height: 50px; /* Altura do espaço entre elementos */
+    width: 100%;  /* Garantir que ocupe a largura da página */
+}
+/*---------------------------------------------------*/
+.quadrado_6 {
+    width: 220px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2370px;
+    left: 50px;
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_1{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2310px;
+    left: 75px;
+    z-index: 1;
+}
+.txt_1{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2380px;
+    left: 60px;
+    z-index: 2;
+}
+.quadrado_7 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2370px;
+    left: 300px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_2{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2310px;
+    left: 300px; /* 225 somar */
+    z-index: 1;
+}
+.txt_2{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2380px;
+    left: 300px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_8 {
+    width: 220px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2370px;
+    left: 525px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_3{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2310px;
+    left: 525px; /* 225 somar */
+    z-index: 1;
+}
+.txt_3{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2380px;
+    left: 525px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_9 {
+    width: 180px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2370px;
+    left: 750px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_4{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2310px;
+    left: 750px; /* 225 somar */
+    z-index: 1;
+}
+.txt_4{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2380px;
+    left: 760px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_10 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2370px;
+    left: 975px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_6{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2310px;
+    left: 975px; /* 225 somar */
+    z-index: 1;
+}
+.txt_5{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2380px;
+    left: 970px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_11 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2370px;
+    left: 1200px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_7{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2310px;
+    left: 1200px; /* 225 somar */
+    z-index: 1;
+}
+.txt_6{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2380px;
+    left: 1220px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_13 {
+    width: 190px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2370px;
+    left: 1420px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_8{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2310px;
+    left: 1425px; /* 225 somar */
+    z-index: 1;
+}
+.txt_7{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2380px;
+    left: 1430px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_14 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2370px;
+    left: 1650px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_9{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2310px;
+    left: 1650px; /* 225 somar */
+    z-index: 1;
+}
+.txt_8{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2380px;
+    left: 1670px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_15 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2370px;
+    left: 1870px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_10{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2310px;
+    left: 1875px; /* 225 somar */
+    z-index: 1;
+}
+.txt_9{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2380px;
+    left: 1890px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_16 {
+    width: 220px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2370px;
+    left: 2100px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_11{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2310px;
+    left: 2100px; /* 225 somar */
+    z-index: 1;
+}
+.txt_10{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2380px;
+    left: 2120px; /* 240 somar */
+    z-index: 2;
+}
+/*---------------------------------------------------*/
+.quadrado_17 {
+    width: 220px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2640px; /* 225 somar */
+    left: 50px;
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_12{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2550px; /* 240 somar */
+    left: 75px;
+    z-index: 1;
+}
+.txt_11{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2650px;/* 270 somar */
+    left: 70px;
+    z-index: 2;
+}
+.quadrado_18 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2640px;
+    left: 300px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_13{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2550px;
+    left: 300px; /* 225 somar */
+    z-index: 1;
+}
+.txt_12{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2650px;
+    left: 320px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_19 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2640px;
+    left: 525px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_14{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2550px;
+    left: 525px; /* 225 somar */
+    z-index: 1;
+}
+.txt_13{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2650px;
+    left: 540px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_20 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2640px;
+    left: 750px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_15{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2550px;
+    left: 750px; /* 225 somar */
+    z-index: 1;
+}
+.txt_14{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2650px;
+    left: 770px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_21 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2640px;
+    left: 975px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_16{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2550px;
+    left: 975px; /* 225 somar */
+    z-index: 1;
+}
+.txt_15{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2650px;
+    left: 990px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_22 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2640px;
+    left: 1200px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_17{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2550px;
+    left: 1200px; /* 225 somar */
+    z-index: 1;
+}
+.txt_16{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2650px;
+    left: 1220px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_23 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2640px;
+    left: 1415px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_18{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2550px;
+    left: 1425px; /* 225 somar */
+    z-index: 1;
+}
+.txt_17{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2650px;
+    left: 1435px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_24 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2640px;
+    left: 1650px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_19{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2550px;
+    left: 1650px; /* 225 somar */
+    z-index: 1;
+}
+.txt_18{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2650px;
+    left: 1665px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_25 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2640px;
+    left: 1875px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_20{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2550px;
+    left: 1875px; /* 225 somar */
+    z-index: 1;
+}
+.txt_19{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2650px;
+    left: 1890px; /* 240 somar */
+    z-index: 2;
+}
+.quadrado_26 {
+    width: 200px;   /* Largura do quadrado */
+    height: 50px;  /* Altura do quadrado */
+    background: rgb(131, 131, 131);
+    position: absolute;
+    top: 2640px;
+    left: 2100px; /* 250 somar */
+    z-index: 2;
+    opacity: 0.5; 
+}
+.img_21{
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 2550px;
+    left: 2100px; /* 225 somar */
+    z-index: 1;
+}
+.txt_20{
+  
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 2650px;
+    left: 2120px; /* 240 somar */
+    z-index: 2;
+}
+.fonte_7{
+    font-family: "Open sans";
+    font-weight: 900;
+    font-size: 3em;
+    color: rgb(91, 91, 91);
+    position: absolute;
+    top: 2800px;
+    left: 10px;  
+}
+
+
+
+
+.image-container {
+    width: 200px; /* Largura inicial do contêiner */
+    overflow: hidden; /* Garante que o zoom da imagem não ultrapasse os limites */
+    display: block; /* Para o link ocupar o espaço do contêiner */
+    text-decoration: none; /* Remove o sublinhado do link */
+    transition: transform 0.3s ease-in-out; /* Suaviza o efeito de zoom ao passar o mouse */
+}
+
+.image-container img {
+    width: 100%; /* Faz a imagem ocupar todo o contêiner */
+    transition: transform 0.3s ease-in-out; /* Adiciona a transição suave na imagem */
+}
+
+.image-container:hover img {
+    transform: scale(1.2); /* Amplia a imagem em 20% ao passar o mouse */
+}
+.texto a {
+    color: rgb(255, 255, 255);
+    text-decoration: none; /* Remove o sublinhado */
+    font-weight: bold;
+}
+
+.texto a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+.slider-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    width: 100%; /* Ajusta a largura do contêiner */
+    max-width: 1000px; /* Limite máximo para largura */
+    margin: auto; /* Centraliza o slider na página */
+    position: relative;
+    z-index: 1;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    z-index: 1;
+}
+
+.slider img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 5px;
+    z-index: 1;
+}
+
+.prev-btn, .next-btn {
+    background-color: #5B5B5B;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1000;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+.prev-btn {
+    left: 10px;
+}
+
+.next-btn {
+    right: 10px;
+}
+
+.prev-btn:hover, .next-btn:hover {
+    background-color: #333;
+}
+.slider_position {
+    position: absolute;
+    top: 3100px; /* Distância do topo */
+    left: 50%; /* Centraliza horizontalmente */
+    transform: translateX(-50%); /* Ajuste para centralizar corretamente */
+    z-index: 900; /* Coloca o slider sobre outros elementos */
+}

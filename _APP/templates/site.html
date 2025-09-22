@@ -1,0 +1,383 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/css.css' %}">
+    
+</head>
+<body class= "cor_site">
+    <script>
+        function showModal(message) {
+            // Cria o modal dinamicamente
+            const modal = document.createElement('div');
+            modal.style.position = 'fixed';
+            modal.style.top = '0';
+            modal.style.left = '0';
+            modal.style.width = '100%';
+            modal.style.height = '100%';
+            modal.style.backgroundColor = 'rgba(0, 0, 0, 0.5)';
+            modal.style.display = 'flex';
+            modal.style.justifyContent = 'center';
+            modal.style.alignItems = 'center';
+            modal.style.zIndex = '1000';
+    
+            // Conteúdo do modal
+            const modalContent = document.createElement('div');
+            modalContent.style.backgroundColor = '#5B5B5B';
+            modalContent.style.padding = '40px';
+            modalContent.style.borderRadius = '12px';
+            modalContent.style.color = 'white'; // Cor do texto
+            modalContent.style.textAlign = 'center'; // Centralizar o texto
+            modalContent.style.fontSize = '20px'; // Tamanho padrão da fonte
+            modalContent.style.fontFamily = 'Open Sans, sans-serif'; // Fonte padrão
+            modalContent.style.lineHeight = '1.6';
+    
+            // HTML interno do modal
+            modalContent.innerHTML = `
+                <p>${message}</p>
+                <p>Ficou interessado em nossos produtos?</p>
+                    <p>
+                Entre em contato pelo WhatsApp: <strong>(21) 9 7753-6113</strong>
+                <a href="https://wa.me/5521977536113?text=Hol%C3%A1%21%20Fiquei%20enteressado%20nos%20seus%20produtos.%20Gostaria%20de%20mais%20detalhes." 
+                   target="_blank" 
+                   style="text-decoration: none; margin-left: 10px;">
+                   <button style="
+                        padding: 10px 20px; 
+                        background-color: #FF6F61; 
+                        color: white; 
+                        border: none; 
+                        border-radius: 8px; 
+                        cursor: pointer; 
+                        font-size: 16px;">
+                        Click Aqui
+                   </button>
+                </a>
+            </p>
+                       <p>
+                ou pelo e-mail: <strong>comercial@gska.com.br</strong>
+                <a href="mailto:gska.comerciodeequipamentos@example.com?subject=Interesse%20nos%20Produtos&body=Hol%C3%A1%21%20Fiquei%20enteressado%20nos%20seus%20produtos.%20Gostaria%20de%20mais%20detalhes."
+                   style="text-decoration: none; margin-left: 10px;">
+                   <button style="
+                        padding: 10px 20px; 
+                        background-color: #FF6F61;
+                        color: white; 
+                        border: none; 
+                        border-radius: 8px; 
+                        cursor: pointer; 
+                        font-size: 16px;">
+                        Click Aqui
+                   </button>
+                </a>
+            </p>
+                <button 
+                    onclick="closeModal(this)" 
+                    style="margin-top: 20px; padding: 10px 20px; border: none; background-color: #FF6F61; color: white; border-radius: 8px; cursor: pointer; font-size: 16px;">
+                    Fechar
+                </button>
+            `;
+    
+            modal.appendChild(modalContent);
+            document.body.appendChild(modal);
+        }
+    
+        function closeModal(button) {
+            const modal = button.parentElement.parentElement;
+            document.body.removeChild(modal);
+        }
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            const slider = document.querySelector('.slider');
+            const slides = document.querySelectorAll('.slider img');
+            const totalSlides = slides.length;
+        
+            // Verifica os limites para loop contínuo
+            if (index >= totalSlides) {
+                currentIndex = 0;
+            } else if (index < 0) {
+                currentIndex = totalSlides - 1;
+            } else {
+                currentIndex = index;
+            }
+        
+            // Desloca o slider para mostrar a imagem correta
+            const slideWidth = slides[currentIndex].clientWidth;
+            slider.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+        }
+        
+        function nextSlide() {
+            showSlide(currentIndex + 1);
+        }
+        
+        function prevSlide() {
+            showSlide(currentIndex - 1);
+        }
+        
+        // Ajusta o tamanho ao carregar a página
+        window.onload = () => showSlide(0);
+    </script>
+    
+        
+    <div class="quadrado"></div>
+    <div class="logo">
+    <img src="{% static 'img/logo.png' %}" alt="Minha Imagem">
+    </div>
+    <div class="imagem_1">
+    <img src="{% static 'img/imagem_1.jpg' %}" alt="Minha Imagem">
+    </div>
+    <br>    
+    <div class= "fonte_1">
+    <p> GKSA</p>
+    </div>
+    <div class= "fonte_2">
+        <p>SOBRE NÓS</p>
+    </div>
+     <div class="quadrado_2"></div>
+
+   
+    <div class= "fonte_3">
+        
+    <p> A Gska é uma empresa especializada em manutenção
+        de equipamentos industriais, venda de ferramentas e
+        motores de diversos tipos.</p>
+    </div>
+    <div class= "quadrado_3"></div>
+<br> 
+    <div class= "fonte_4">
+    <h1>Produtos:</h1>
+    </div>    
+    <div class="quadrado_6"></div>
+    <div class= "img_1"><a  class="image-container"  onclick="showModal('{{ item.message }}')">
+        <img src="{% static 'img/carrinhodemadeira.jpg' %}" alt="Carrinho de Madeira">
+    
+    </div>
+    <div class= "txt_1">
+        Carrinho de cortar grama
+    </div>
+</a>
+    <div class="quadrado_7"></div>
+    <div class= "img_2"><a  class="image-container"  onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/tratodecortargrama.jpg' %}" alt="Trato de Cortar Grama" width="200" height="200">
+</div>
+<div class= "txt_2">
+       Trator de Cortar Grama
+</div>
+</a>
+    <div class="quadrado_8"></div>
+    <div class= "img_3"> <a  class="image-container"   onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/carrinhodegramamanual.jpg' %}" alt="Carrinho de Grama Manual" width="200" height="200">
+</div>
+<div class= "txt_3">
+       Cortador de Grama Manual
+</div>
+</a>
+    <div class="quadrado_9"></div>
+    <div class= "img_4"><a  class="image-container"   onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/esmeril.jpg' %}" alt="Esmeril" width="200" height="200">
+</div>
+<div class= "txt_4">
+       Esmeril
+</div>
+</a>
+    <div class="quadrado_10"></div>
+
+    <div class="quadrado_11"></div>
+    <div class= "img_6"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/ticotico.jpg' %}" alt="Tico-tico" width="200" height="200">
+</div>
+<div class= "txt_5">
+       Tico-tico
+</div>
+</a>
+    <div class="quadrado_12"></div>
+    <div class= "img_7"><a  class="image-container" onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/makita.jpg' %}" alt="Makita" width="200" height="200">
+</div>
+<div class= "txt_6">
+       Makita
+</div>
+</a>
+    <div class="quadrado_13"></div>
+    <div class= "img_8"><a  class="image-container" onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/motoserra.jpg' %}" alt="Motosserra" width="200" height="200">
+</div>
+<div class= "txt_7">
+       Motosserra
+</div>
+</a>
+    <div class="quadrado_14"></div>
+    <div class= "img_9"><a  class="image-container" onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/rocadeira.jpg' %}" alt="Roçadeira" width="200" height="200">
+</div>
+<div class= "txt_8">
+       roçadeira
+</div>
+</a>
+    <div class="quadrado_15"></div>
+    <div class= "img_10"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/furadeira.jpg' %}" alt="Furadeira" width="200" height="200">
+</div>
+<div class= "txt_9">
+     Furadeira  
+</div>
+</a>
+    <div class="quadrado_16"></div>
+    <div class= "img_11"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/martelete.jpg' %}" alt="Martelete" width="200" height="200">
+</div>
+<div class= "txt_10">
+       Martelete
+</div>
+</a>
+    <div class="quadrado_17"></div>
+    <div class= "img_12"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/motorcultivador.jpg' %}" alt="Motor Cultivador" width="200" height="200">
+</div>
+<div class= "txt_11">
+       Motor Cultivador
+</div>
+</a>
+    <div class="quadrado_18"></div>
+    <div class= "img_13"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/extratora.jpg' %}" alt="Extratora" width="200" height="200">
+</div>
+<div class= "txt_12">
+       Extratora
+</div>
+</a>
+    <div class="quadrado_19"></div>
+    <div class= "img_14"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/soprador.jpg' %}" alt="Soprador" width="200" height="200">
+</div>
+<div class= "txt_13">
+       Soprador
+</div>
+</a>
+    <div class="quadrado_20"></div>
+    <div class= "img_15"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/maquinadesolda.jpg' %}" alt="Máquina de Solda" width="200" height="200">
+</div>
+<div class= "txt_14">
+       Máquina de Solda
+</div>
+</a>
+    <div class="quadrado_21"></div>
+    <div class= "img_16"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/aspiradordepo.jpg' %}" alt="Aspirador de Pó" width="200" height="200">
+</div>
+<div class= "txt_15">
+       Aspirador
+</div>
+</a>
+    <div class="quadrado_22"></div>
+    <div class= "img_17"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/motobombas.jpg' %}" alt="Motobombas" width="200" height="200">
+</div>
+<div class= "txt_16">
+       Motobomba
+</div>
+</a>
+    <div class="quadrado_23"></div>
+    <div class= "img_18"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/geradorag.jpg' %}" alt="Gerador a Gasolina" width="200" height="200">
+</div>
+<div class= "txt_17">
+       Gerador a Gasolina
+</div>
+</a>
+    <div class="quadrado_24"></div>
+    <div class= "img_19"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/geradorad.jpg' %}" alt="Gerador a Diesel" width="200" height="200">
+</div>
+<div class= "txt_18">
+       Gerador a Diesel
+</div>
+</a>
+    <div class="quadrado_25"></div>
+    <div class= "img_20"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/compressordear.jpg' %}" alt="Compressor de Ar" width="200" height="200">
+</div>
+<div class= "txt_19">
+       Compressor de Ar
+</div>
+</a>
+    <div class="quadrado_26"></div>
+    <div class= "img_21"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/paleteira.jpg' %}" alt="Paleteira" width="200" height="200">
+</div>
+
+<div class= "txt_20">
+       Paleteira
+</div>
+</a>
+
+    <div class= "fonte_7">
+    <h1> Serviços:</h1>
+    </div>
+    <div class= "slider_position">
+        <div class="slider-container">
+            <button class="prev-btn" onclick="prevSlide()">&#8592;</button>
+            <div class="slider">
+                <img src="{% static 'img/parametrização.jpeg' %}" alt="motor cat">
+                <img src="{% static 'img/motorcat.jpeg' %}" alt="motor cat">
+                <img src="{% static 'img/geralmanutenção.jpeg' %}" alt="motor cat">
+            </div>
+            <button class="next-btn" onclick="nextSlide()">&#8594;</button>
+        </div>
+    </div>
+    <div class="quadrado_5"></div>
+    
+    <div class="fonte_6">
+    <h1>Onde Atendemos?</h1>
+    </div>
+
+    <div class= "mapa_brasil">
+    <img src="{% static 'img/mapa_brasil.png' %}" alt="Minha Imagem">
+    </div>
+    <div class="texto">
+        <br>   
+        <br>
+        <h1>Empresa</h1>
+        <p>
+            <a href="http://127.0.0.1:8000/termos/termos/" target="_blank">Termos de uso do site</a>
+        </p>
+        <p>
+            <a href="http://127.0.0.1:8000/propriedade/propriedade/" target="_blank">Termos de uso de propriedade intelectual</a>
+        </p>
+    </div>
+    
+        <div class= "texto_2">
+        <h1>Parceiros</h1>
+        </div>
+        <div class= "circulo_1"></div/> 
+        <div class= "circulo_2"></div/>  
+        <div class= "circulo_3"></div/> 
+    <div class="Parceiros_1">
+        <img src="{% static 'img/cliente_1.png' %}" alt="Imagem Ajustada" width="100" height="100">   
+    </div>
+        <div class="Parceiros_2"> 
+        <img src="{% static 'img/cliente_2_2.png' %}" alt="Minha Imagem"  width="80" height="80">
+    </div>
+        <div class="Parceiros_3">
+        <img src="{% static 'img/cliente_3.png' %}" alt="Minha Imagem"  width="100" height="100">
+    </div>
+        <br>
+    <div class= "quadrado_4"></div>
+    <div class= "texto_3">
+        <h1>Contatos</h1> 
+        
+               
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(21)9 7753-6113</p>
+          
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;gska.comerciodeequipamentos</p>
+   
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;comercial@gska.com.br</p>
+
+    <div class="icon_1"> <img src="{% static 'img/whats.png' %}" alt="Minha Imagem" width="50" height="50"> </div>
+    <div class="icon_2"> <img src="{% static 'img/instagram.png' %}" alt="Minha Imagem" width="50" height="50"> </div>
+    <div class="icon_3"> <img src="{% static 'img/email.png' %}" alt="Minha Imagem" width="50" height="50"> </div>
+</body>
+</html>

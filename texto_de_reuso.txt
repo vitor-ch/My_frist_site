@@ -1,0 +1,40 @@
+    <div class="quadrado_27"></div>
+    <div class= "img_22"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/empilhadeira.jpg' %}" alt="Empilhadeira" width="200" height="200">
+</div>
+<div class= "txt_21">
+       Empilhadeira
+</div>
+</a>
+    <div class="quadrado_28"></div>
+    <div class= "img_23"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/bombadeagua.jpg' %}" alt="Bomba de Água" width="200" height="200">
+</div>
+<div class= "txt_22">
+       Bomba d'Água
+</div>
+</a>
+    <div class="quadrado_29"></div>
+    <div class= "img_24"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/furadeiradebancada.jpg' %}" alt="Furadeira de Bancada" width="200" height="200">
+</div>
+<div class= "txt_23">
+       Furadeira de Bancada
+</div>
+</a>
+    <div class="quadrado_30"></div>
+    <div class= "img_25"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/lixadeira.jpg' %}" alt="Lixadeira" width="200" height="200">
+</div>
+<div class= "txt_24">
+       Lixadeira
+</div>
+</a>
+    <div class="quadrado_31"></div>
+    <div class= "img_26"><a  class="image-container"    onclick="showModal('{{ item.message }}')">
+    <img src="{% static 'img/miniserra.jpg' %}" alt="Mini Serra" width="200" height="200">
+</div>
+<div class= "txt_25">
+       Mini Serra
+</div>
+</a>
